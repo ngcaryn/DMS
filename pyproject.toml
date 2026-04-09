@@ -1,0 +1,18 @@
+[project]
+name = "msrp-crawler"
+version = "0.1.0"
+description = "Config-driven MSRP crawler pipeline for global passenger vehicle markets"
+requires-python = ">=3.10"
+dependencies = [
+  "playwright>=1.50.0"
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
